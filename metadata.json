@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AudioBook Agent",
+  "description": "Convert your textbooks and documents into engaging, lifelike audio using Gemini 2.5's advanced Text-to-Speech capabilities.",
+  "requestFramePermissions": []
+}
